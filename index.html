@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manga Portfoliosi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #1a1a1a;
+            color: #e0e0e0;
+        }
+        .hero-section {
+            background-image: url('https://placehold.co/1920x1080/282828/e0e0e0?text=Sizning+Rasm+Suratingiz');
+            background-size: cover;
+            background-position: center;
+        }
+        .portfolio-card {
+            transition: transform 0.3s ease-in-out;
+        }
+        .portfolio-card:hover {
+            transform: scale(1.03);
+        }
+        .nav-link {
+            transition: color 0.3s ease-in-out;
+        }
+        .nav-link:hover {
+            color: #ff6347;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header -->
+    <header class="p-6 bg-gray-900 shadow-lg fixed w-full top-0 z-50">
+        <nav class="container mx-auto flex justify-between items-center">
+            <a href="#" class="text-3xl font-bold text-white nav-link">Sizning Ismingiz</a>
+            <ul class="flex space-x-6">
+                <li><a href="#about" class="nav-link text-white">Men haqimda</a></li>
+                <li><a href="#portfolio" class="nav-link text-white">Portfolio</a></li>
+                <li><a href="#contact" class="nav-link text-white">Aloqa</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section h-screen flex items-center justify-center text-center">
+        <div class="bg-black bg-opacity-50 p-10 rounded-xl max-w-2xl mx-auto border-4 border-gray-700">
+            <h1 class="text-5xl md:text-7xl font-bold text-white mb-4">Sizning Manga San'atingiz</h1>
+            <p class="text-xl md:text-2xl text-gray-200 mb-8">
+                Manga va komiks san'atiga bo'lgan ishtiyoqimni aks ettiruvchi ishlarni ko'ring.
+            </p>
+            <a href="#portfolio" class="bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 px-8 rounded-full text-lg shadow-lg transition-all duration-300">
+                Ishlarimni ko'rish
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6 md:px-12 text-center">
+            <h2 class="text-4xl font-bold text-white mb-6">Men haqimda</h2>
+            <div class="flex flex-col md:flex-row items-center md:space-x-12">
+                <img src="https://yandex-images.clstorage.net/SI4Bz7233/0c4bb1HZqJu/IwOmiC30oPwUVKBHtnIJAtqzW7oLWhDjx1iIef7fk-AzACWuLwPyao_ljyQb_WcUXW8JvdNwL7_V3WawQaDjP_eGNZm9MvWoRdJ1RbazSYWN45_9HdsHpVfMSm3_xJy8e9yqpPbJL_WFI07nW3z3Bo_8EvNCbDwmCoH5blZ8Jy9rwupIpKSrPl3EJkT7d0LNinSUfhhSy6DMCtN0b8DfcD5SpqfwTmT6C6sGIdd__VZGM5g91yB4J8NK_m2Zt-ft6cynBagtIvAdDC9Ktb-DiUA61PfRXkUtBc0Vs6aI2jg232au_wPrPs_sg22X-DGcQ71RfV4kMKtIg7Fn1vlhYWjGZoHrpKI-XIzjDfPxRMQNMRD5ndKBqshMVnziDd09MlWhpvRKZbbD6Iwinnl0GQe4ETifLnAngYEwZ5i3Iq8ohaDM7yGtsV3NYsVwfk7OQbXZPdBSQaEMRNdxJ4kSsjoUpy7_SeP5TK_NqJE_-ZfAspy8EezyaYFE-29S_q8nIc4iT2vjK_6Zz-OCN7dDgIty3j-VWgUqigsWcS0OkTg_Xm3j9kVkdI-uQKxfPDUfAv0bthQnsiKKQ7mklTijbyLHrgigriX1VUQgAbe2BIeMPpd_Ux7HrY6B37VnQhGxOFcuJLwOK37O6EQgkL6zFUF4VXgT53YuwUI7ZRF2J-9qDK2GYusoeZLF4s1zfgIFxH5bPFtTzmrKRdx4o0Me_Lcd7Gf2CmA7DmxL7pu8Mh5JuhX20yW0JwBL-6iYP2lv541niuNhrjCSRO7FNP9ESUp7mXWZ0Yfqyoqf9OLPFX1wHm9lvMFqdsvsRy8eNvSUyHubcpeuMWvNRbjhETygreZPo0VioWaw3QUlRfR1RUKIu5E8U1wHp4tCm31oDpU1OdItrjGOK7zHo4QlH_78kIMw2zEZYHDhQYlxbxI2Kaphhi9Go20pP1IN44t0-EAGAXEe_tgbA2nHD1b5bw" alt="Profil rasmi" class="rounded-full w-48 h-48 md:w-64 md:h-64 mb-8 md:mb-0 border-4 border-gray-700">
+                <p class="text-lg text-gray-400 max-w-3xl leading-relaxed mx-auto">
+                    Salom! Mening ismim [Sizning Ismingiz]. Men manga va komikslar chizishga ixtisoslashgan rassomman. Bolaligimdan beri yapon animatsiyasi va san'atiga qiziqaman va o'z hikoyalarimni rasm orqali aytib berishni yaxshi ko'raman. Bu yerda siz mening eng sevimli qahramonlarim, sahifalarim va tasvirlarimni topishingiz mumkin. Yangi loyihalar uchun hamkorlikka ochiqman.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 bg-gray-800">
+        <div class="container mx-auto px-6 md:px-12">
+            <h2 class="text-4xl font-bold text-white text-center mb-12">Portfolio</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Qahramon dizayni -->
+                <div class="bg-gray-700 p-6 rounded-xl shadow-lg portfolio-card">
+                    <img src="https://i.pinimg.com/736x/76/42/d9/7642d98df57fddfa740688c599259dfa.jpg" alt="Qahramon dizayni" class="w-full h-auto rounded-lg mb-4 border-2 border-gray-600">
+                    <h3 class="text-xl font-bold text-white mb-2">Qahramon Dizayni</h3>
+                    <p class="text-gray-300">Har xil pozalardagi va yuz ifodalaridagi qahramonlar namunalari.</p>
+                </div>
+
+                <!-- Hikoya sahifasi -->
+                <div class="bg-gray-700 p-6 rounded-xl shadow-lg portfolio-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Death_of_Ivan_Ilyich_title_page.jpg/250px-Death_of_Ivan_Ilyich_title_page.jpg" alt="Hikoya sahifasi" class="w-full h-auto rounded-lg mb-4 border-2 border-gray-600">
+                    <h3 class="text-xl font-bold text-white mb-2">Hikoya Sahifasi</h3>
+                    <p class="text-gray-300">Yarim hikoyali, bir sahifali namunalar.</p>
+                </div>
+
+                <!-- Rangli illyustratsiya -->
+                <div class="bg-gray-700 p-6 rounded-xl shadow-lg portfolio-card">
+                    <img src="https://i0.wp.com/gamingonphone.com/wp-content/uploads/2022/07/wildrift_rankedgameexperience_3.3update.jpg" alt="Rangli illyustratsiya" class="w-full h-auto rounded-lg mb-4 border-2 border-gray-600">
+                    <h3 class="text-xl font-bold text-white mb-2">Rangli Illyustratsiya</h3>
+                    <p class="text-gray-300">To'liq rangli san'at asarlari.</p>
+                </div>
+
+                <!-- Boshqa rasmlar -->
+                <div class="bg-gray-700 p-6 rounded-xl shadow-lg portfolio-card">
+                    <img src="https://avatars.mds.yandex.net/i?id=179ccf84faed15fd6c94b397e5296b09_l-9848644-images-thumbs&n=13" alt="Qora-oq rasm" class="w-full h-auto rounded-lg mb-4 border-2 border-gray-600">
+                    <h3 class="text-xl font-bold text-white mb-2">Qora-oq rasm</h3>
+                    <p class="text-gray-300">An'anaviy qora va oq uslubdagi namunalar.</p>
+                </div>
+                
+                <div class="bg-gray-700 p-6 rounded-xl shadow-lg portfolio-card">
+                    <img src="https://avatars.mds.yandex.net/i?id=22c4d345070f54ed965e9c8e8f70cb7cee6af826-5879346-images-thumbs&n=13" alt="Fon tasviri" class="w-full h-auto rounded-lg mb-4 border-2 border-gray-600">
+                    <h3 class="text-xl font-bold text-white mb-2">Fon Tasviri</h3>
+                    <p class="text-gray-300">Fon dizayni bo'yicha mahoratimni ko'rsatuvchi ishlar.</p>
+                </div>
+                
+                <div class="bg-gray-700 p-6 rounded-xl shadow-lg portfolio-card">
+                    <img src="https://i.pinimg.com/originals/3f/9e/e9/3f9ee9521b4bc701dc5f326434c3f012.jpg" alt="Komiks sahifasi" class="w-full h-auto rounded-lg mb-4 border-2 border-gray-600">
+                    <h3 class="text-xl font-bold text-white mb-2">Komiks Sahifasi</h3>
+                    <p class="text-gray-300">To'liq sahifali komiks namunasi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6 md:px-12 text-center">
+            <h2 class="text-4xl font-bold text-white mb-6">Aloqa</h2>
+            <p class="text-lg text-gray-400 max-w-xl mx-auto mb-8">
+                Agar sizda biror loyiha yoki savollar bo'lsa, men bilan bog'laning.
+            </p>
+            <a href="mailto:sizning_emailingiz@example.com" class="bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 px-8 rounded-full text-lg shadow-lg transition-all duration-300">
+                Email yuborish
+            </a>
+            <div class="mt-8 flex justify-center space-x-6">
+                <!-- Ijtimoiy tarmoqlar havolalari -->
+                <a href="#" target="_blank" class="text-gray-400 hover:text-white transition-colors duration-300">
+                    <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm-2 16h-2v-6h2v6zm-1-7.5c-.828 0-1.5-.672-1.5-1.5s.672-1.5 1.5-1.5 1.5.672 1.5 1.5-.672 1.5-1.5 1.5zm11 7.5h-2v-4c0-2.209-1.791-4-4-4s-4 1.791-4 4v4h-2v-6h2l.067 1.545c.571-1.071 1.636-1.545 2.871-1.545 3.518 0 5.062 2.102 5.062 5.253v.754z"/>
+                    </svg>
+                </a>
+                <a href="#" target="_blank" class="text-gray-400 hover:text-white transition-colors duration-300">
+                    <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M22.25 4.103c-.773.344-1.606.577-2.476.684.896-.537 1.586-1.387 1.91-2.404-.84.498-1.77.864-2.753 1.056C17.653 2.518 16.51 2 15.283 2c-2.407 0-4.364 1.957-4.364 4.364 0 .343.039.675.115.996-3.626-.182-6.837-1.915-8.988-4.542-.375.642-.592 1.387-.592 2.195 0 1.514.77 2.853 1.936 3.633-.715-.022-1.385-.219-1.972-.544-.002.018-.002.035-.002.053 0 2.115 1.503 3.879 3.493 4.286-.366.1-.75.155-1.149.155-.281 0-.554-.027-.82-.078.556 1.73 2.164 2.997 4.075 3.03-.434.341-2.298 1.157-3.905 1.157-.255 0-.506-.015-.756-.044C4.191 21.092 6.452 22 8.941 22c6.91 0 10.68-5.72 10.68-10.681 0-.164-.003-.328-.01-.491.737-.534 1.374-1.196 1.88-1.95z"/>
+                    </svg>
+                </a>
+                <!-- Boshqa ijtimoiy tarmoqlar uchun boshqa SVG ikonkalarni qo'shing -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-6 text-center text-gray-400">
+        <div class="container mx-auto">
+            <p>&copy; 2024 Sizning Ismingiz. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
